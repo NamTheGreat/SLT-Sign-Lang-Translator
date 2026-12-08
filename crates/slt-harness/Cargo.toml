@@ -1,0 +1,11 @@
+[package]
+name = "slt-harness"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+slt-core = { path = "../slt-core" }
+slt-landmarks = { path = "../slt-landmarks" }
+slt-model = { path = "../slt-model" }
+burn = { version = "0.22", features = ["metal", "flex"] }
+nokhwa = { version = "0.10", features = ["input-native"] }
