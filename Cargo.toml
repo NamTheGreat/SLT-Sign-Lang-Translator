@@ -3,4 +3,5 @@ resolver = "3"
 members = [
     "crates/slt-core",
     "crates/slt-data",
+    "crates/slt-model",
 ]
