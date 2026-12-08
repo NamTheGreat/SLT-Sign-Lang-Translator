@@ -1,0 +1,8 @@
+[package]
+name = "slt-data"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+slt-core = { path = "../slt-core" }
+parquet = { version = "60.2", default-features = false, features = ["snap", "zstd", "flate2-zlib-rs", "lz4"] }
