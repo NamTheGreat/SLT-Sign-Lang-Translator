@@ -19,6 +19,10 @@ ENV/
 data/
 model/
 *.npy
+*.mpk
+
+# Rust
+/target
 
 # Flutter / Dart
 .dart_tool/
