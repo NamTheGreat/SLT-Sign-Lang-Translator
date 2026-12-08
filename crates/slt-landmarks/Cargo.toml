@@ -1,0 +1,8 @@
+[package]
+name = "slt-landmarks"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+slt-core = { path = "../slt-core" }
+libloading = "0.8"
