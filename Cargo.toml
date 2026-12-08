@@ -6,4 +6,5 @@ members = [
     "crates/slt-model",
     "crates/slt-landmarks",
     "crates/slt-harness",
+    "crates/slt-app",
 ]
